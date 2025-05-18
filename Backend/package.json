@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "dev": "npx nodemon",
-    "start": "node"
+    "dev": "node init && npx nodemon",
+    "start": "node init && node"
   },
   "author": "",
   "license": "ISC",
